@@ -1,0 +1,75 @@
+{
+  "vertex": "shaytanclient:core/kawase",
+  "fragment": "shaytanclient:core/handglow",
+  "samplers": [
+    {
+      "name": "Sampler0"
+    },
+    {
+      "name": "Sampler1"
+    }
+  ],
+  "uniforms": [
+    {
+      "name": "Color1",
+      "type": "float",
+      "count": 3,
+      "values": [
+        0.25,
+        0.9,
+        1.0
+      ]
+    },
+    {
+      "name": "Color2",
+      "type": "float",
+      "count": 3,
+      "values": [
+        0.25,
+        0.9,
+        1.0
+      ]
+    },
+    {
+      "name": "Strength",
+      "type": "float",
+      "count": 1,
+      "values": [
+        1.0
+      ]
+    },
+    {
+      "name": "Time",
+      "type": "float",
+      "count": 1,
+      "values": [
+        0.0
+      ]
+    },
+    {
+      "name": "Inner",
+      "type": "float",
+      "count": 1,
+      "values": [
+        0.35
+      ]
+    },
+    {
+      "name": "Outline",
+      "type": "float",
+      "count": 1,
+      "values": [
+        1.5
+      ]
+    },
+    {
+      "name": "Px",
+      "type": "float",
+      "count": 2,
+      "values": [
+        0.001,
+        0.001
+      ]
+    }
+  ]
+}

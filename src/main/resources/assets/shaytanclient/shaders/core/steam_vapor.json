@@ -1,0 +1,14 @@
+{
+  "vertex": "shaytanclient:core/kawase",
+  "fragment": "shaytanclient:core/steam_vapor",
+  "samplers": [
+    {
+      "name": "Sampler0"
+    }
+  ],
+  "uniforms": [
+    { "name": "Time", "type": "float", "count": 1, "values": [ 0.0 ] },
+    { "name": "Range", "type": "float", "count": 1, "values": [ 0.3 ] },
+    { "name": "Aspect", "type": "float", "count": 1, "values": [ 1.7777 ] }
+  ]
+}

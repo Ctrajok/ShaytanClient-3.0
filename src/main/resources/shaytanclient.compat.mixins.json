@@ -1,0 +1,15 @@
+{
+  "required": false,
+  "package": "ctr.Shaytan.mixin.compat",
+  "plugin": "ctr.Shaytan.mixinplugin.ShaytanCompatPlugin",
+  "compatibilityLevel": "JAVA_21",
+  "refmap": "shaytanclient-refmap.json",
+  "client": [
+    "vanilla.MixinChunkAnimatorVanilla",
+    "sodium.MixinSodiumShaderLoader",
+    "sodium.MixinSodiumChunkRenderer"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}

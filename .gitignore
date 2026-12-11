@@ -1,0 +1,62 @@
+# gradle
+
+.gradle/
+build/
+out/
+classes/
+
+# eclipse
+
+*.launch
+
+# idea
+
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# vscode
+
+.settings/
+.vscode/
+bin/
+.classpath
+.project
+
+# macos
+
+*.DS_Store
+
+# fabric
+
+run/
+
+# java
+
+hs_err_*.log
+replay_*.log
+*.hprof
+*.jfr
+
+# локальные копии и бэкапы (не для репозитория)
+_backup/
+
+# чужие исходники, лежат только для справки
+grim/
+ingame/source/
+viafabricpluse/source/
+
+# сторонние jar: в репозитории только те, без которых проект не собирается
+devmods/
+viafabricpluse/*.jar
+!viafabricpluse/ViaFabricPlus-4.0.5-BACKPORT.jar
+
+# системное и временное
+Thumbs.db
+*.log
+.claude/
+
+# готовые файлы для раздачи
+release/
+tools/

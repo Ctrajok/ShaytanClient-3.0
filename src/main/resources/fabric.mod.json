@@ -1,0 +1,43 @@
+{
+	"schemaVersion": 1,
+	"id": "shaytanclient",
+	"version": "${version}",
+	"name": "ShaytanClient",
+	"description": "Основная игра!",
+	"authors": [
+		"Ctraj0k"
+	],
+	"contact": {
+		"homepage": "https://github.com/Ctrajok/ShaytanClient-3.0",
+		"sources": "https://github.com/Ctrajok/ShaytanClient-3.0"
+	},
+	"license": "Minecraft EULA",
+	"icon": "assets/shaytanclient/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"ctr.Shaytan.ShaytanClient"
+		]
+	},
+	"jars": [
+		{
+			"file": "ingame/IAS-Fabric-1.21.4-9.0.4.jar"
+		},
+		{
+			"file": "ingame/ViaFabricPlus-4.0.5-BACKPORT.jar"
+		}
+	],
+	"mixins": [
+		"shaytanclient.mixins.json",
+		"shaytanclient.compat.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.16.14",
+		"minecraft": "~1.21.4",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}

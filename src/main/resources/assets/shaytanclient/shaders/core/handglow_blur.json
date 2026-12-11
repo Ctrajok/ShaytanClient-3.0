@@ -1,0 +1,28 @@
+{
+  "vertex": "shaytanclient:core/kawase",
+  "fragment": "shaytanclient:core/handglow_blur",
+  "samplers": [
+    {
+      "name": "Sampler0"
+    }
+  ],
+  "uniforms": [
+    {
+      "name": "Step",
+      "type": "float",
+      "count": 2,
+      "values": [
+        0.001,
+        0.0
+      ]
+    },
+    {
+      "name": "Radius",
+      "type": "float",
+      "count": 1,
+      "values": [
+        4.0
+      ]
+    }
+  ]
+}

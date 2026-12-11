@@ -1,0 +1,26 @@
+{
+  "vertex": "shaytanclient:core/kawase",
+  "fragment": "shaytanclient:core/steam",
+  "samplers": [
+    {
+      "name": "Sampler0"
+    },
+    {
+      "name": "Sampler1"
+    },
+    {
+      "name": "Sampler2"
+    }
+  ],
+  "uniforms": [
+    { "name": "MistColor", "type": "float", "count": 3, "values": [ 0.88, 0.96, 1.0 ] },
+    { "name": "EdgeColor", "type": "float", "count": 3, "values": [ 0.6, 0.92, 1.0 ] },
+    { "name": "Time", "type": "float", "count": 1, "values": [ 0.0 ] },
+    { "name": "Fill", "type": "float", "count": 1, "values": [ 0.55 ] },
+    { "name": "Glow", "type": "float", "count": 1, "values": [ 1.0 ] },
+    { "name": "Outline", "type": "float", "count": 1, "values": [ 1.5 ] },
+    { "name": "Vapor", "type": "float", "count": 1, "values": [ 1.0 ] },
+    { "name": "Px", "type": "float", "count": 2, "values": [ 0.001, 0.001 ] },
+    { "name": "Aspect", "type": "float", "count": 1, "values": [ 1.7777 ] }
+  ]
+}

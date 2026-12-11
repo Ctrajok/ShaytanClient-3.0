@@ -1,0 +1,1499 @@
+{
+  "version": 1,
+  "presets": {
+    "Ферма зельеварок": {
+      "Невидимость": {
+        "version": 1,
+        "type": "Ферма зельеварок",
+        "potion": "Невидимость",
+        "forward": "west",
+        "size": {
+          "x": 15,
+          "y": 6,
+          "z": 6
+        },
+        "blocks": [
+          {
+            "u": 0,
+            "y": 0,
+            "w": 8,
+            "id": "minecraft:stone"
+          },
+          {
+            "u": -5,
+            "y": 0,
+            "w": 8,
+            "id": "minecraft:stone"
+          },
+          {
+            "u": 0,
+            "y": 0,
+            "w": 7,
+            "id": "minecraft:stone"
+          },
+          {
+            "u": -1,
+            "y": 0,
+            "w": 7,
+            "id": "minecraft:stone"
+          },
+          {
+            "u": -4,
+            "y": 0,
+            "w": 7,
+            "id": "minecraft:stone"
+          },
+          {
+            "u": -5,
+            "y": 0,
+            "w": 7,
+            "id": "minecraft:stone"
+          },
+          {
+            "u": 0,
+            "y": 0,
+            "w": 6,
+            "id": "minecraft:stone"
+          },
+          {
+            "u": -1,
+            "y": 0,
+            "w": 6,
+            "id": "minecraft:redstone_wall_torch",
+            "props": {
+              "facing": "south",
+              "lit": "true"
+            }
+          },
+          {
+            "u": -2,
+            "y": 0,
+            "w": 6,
+            "id": "minecraft:hopper",
+            "props": {
+              "enabled": "false",
+              "facing": "east"
+            }
+          },
+          {
+            "u": -3,
+            "y": 0,
+            "w": 6,
+            "id": "minecraft:hopper",
+            "props": {
+              "enabled": "false",
+              "facing": "east"
+            }
+          },
+          {
+            "u": -4,
+            "y": 0,
+            "w": 6,
+            "id": "minecraft:redstone_wall_torch",
+            "props": {
+              "facing": "north",
+              "lit": "true"
+            }
+          },
+          {
+            "u": -5,
+            "y": 0,
+            "w": 6,
+            "id": "minecraft:stone"
+          },
+          {
+            "u": 0,
+            "y": 0,
+            "w": 5,
+            "id": "minecraft:redstone_wire",
+            "props": {
+              "east": "side",
+              "north": "none",
+              "power": "0",
+              "south": "none",
+              "west": "up"
+            }
+          },
+          {
+            "u": -2,
+            "y": 0,
+            "w": 5,
+            "id": "minecraft:chest",
+            "props": {
+              "facing": "east",
+              "type": "LEFT",
+              "waterlogged": "false"
+            }
+          },
+          {
+            "u": -3,
+            "y": 0,
+            "w": 5,
+            "id": "minecraft:chest",
+            "props": {
+              "facing": "east",
+              "type": "RIGHT",
+              "waterlogged": "false"
+            }
+          },
+          {
+            "u": -5,
+            "y": 0,
+            "w": 5,
+            "id": "minecraft:redstone_wire",
+            "props": {
+              "east": "side",
+              "north": "none",
+              "power": "0",
+              "south": "none",
+              "west": "up"
+            }
+          },
+          {
+            "u": 0,
+            "y": 0,
+            "w": 4,
+            "id": "minecraft:redstone_wire",
+            "props": {
+              "east": "side",
+              "north": "none",
+              "power": "0",
+              "south": "none",
+              "west": "side"
+            }
+          },
+          {
+            "u": -5,
+            "y": 0,
+            "w": 4,
+            "id": "minecraft:redstone_wire",
+            "props": {
+              "east": "side",
+              "north": "none",
+              "power": "0",
+              "south": "none",
+              "west": "side"
+            }
+          },
+          {
+            "u": 0,
+            "y": 0,
+            "w": 3,
+            "id": "minecraft:redstone_wire",
+            "props": {
+              "east": "none",
+              "north": "none",
+              "power": "0",
+              "south": "side",
+              "west": "side"
+            }
+          },
+          {
+            "u": -1,
+            "y": 0,
+            "w": 3,
+            "id": "minecraft:redstone_wire",
+            "props": {
+              "east": "none",
+              "north": "side",
+              "power": "0",
+              "south": "side",
+              "west": "none"
+            }
+          },
+          {
+            "u": -2,
+            "y": 0,
+            "w": 3,
+            "id": "minecraft:redstone_wire",
+            "props": {
+              "east": "side",
+              "north": "side",
+              "power": "0",
+              "south": "side",
+              "west": "none"
+            }
+          },
+          {
+            "u": -3,
+            "y": 0,
+            "w": 3,
+            "id": "minecraft:redstone_wire",
+            "props": {
+              "east": "none",
+              "north": "side",
+              "power": "0",
+              "south": "side",
+              "west": "none"
+            }
+          },
+          {
+            "u": -4,
+            "y": 0,
+            "w": 3,
+            "id": "minecraft:redstone_wire",
+            "props": {
+              "east": "none",
+              "north": "side",
+              "power": "0",
+              "south": "side",
+              "west": "none"
+            }
+          },
+          {
+            "u": -5,
+            "y": 0,
+            "w": 3,
+            "id": "minecraft:redstone_wire",
+            "props": {
+              "east": "none",
+              "north": "side",
+              "power": "0",
+              "south": "none",
+              "west": "side"
+            }
+          },
+          {
+            "u": -2,
+            "y": 0,
+            "w": 2,
+            "id": "minecraft:redstone_wire",
+            "props": {
+              "east": "side",
+              "north": "none",
+              "power": "0",
+              "south": "none",
+              "west": "side"
+            }
+          },
+          {
+            "u": 0,
+            "y": 0,
+            "w": 1,
+            "id": "minecraft:redstone_wire",
+            "props": {
+              "east": "side",
+              "north": "side",
+              "power": "1",
+              "south": "side",
+              "west": "side"
+            }
+          },
+          {
+            "u": -1,
+            "y": 0,
+            "w": 1,
+            "id": "minecraft:sticky_piston",
+            "props": {
+              "extended": "true",
+              "facing": "south"
+            }
+          },
+          {
+            "u": -2,
+            "y": 0,
+            "w": 1,
+            "id": "minecraft:piston_head",
+            "props": {
+              "facing": "south",
+              "short": "false",
+              "type": "sticky"
+            }
+          },
+          {
+            "u": -3,
+            "y": 0,
+            "w": 1,
+            "id": "minecraft:redstone_block"
+          },
+          {
+            "u": -4,
+            "y": 0,
+            "w": 1,
+            "id": "minecraft:sticky_piston",
+            "props": {
+              "extended": "false",
+              "facing": "north"
+            }
+          },
+          {
+            "u": -5,
+            "y": 0,
+            "w": 1,
+            "id": "minecraft:redstone_wire",
+            "props": {
+              "east": "side",
+              "north": "side",
+              "power": "2",
+              "south": "side",
+              "west": "side"
+            }
+          },
+          {
+            "u": 0,
+            "y": 0,
+            "w": 0,
+            "id": "minecraft:cobblestone"
+          },
+          {
+            "u": -1,
+            "y": 0,
+            "w": 0,
+            "id": "minecraft:comparator",
+            "props": {
+              "facing": "south",
+              "mode": "compare",
+              "powered": "true"
+            }
+          },
+          {
+            "u": -2,
+            "y": 0,
+            "w": 0,
+            "id": "minecraft:hopper",
+            "props": {
+              "enabled": "true",
+              "facing": "south"
+            }
+          },
+          {
+            "u": -3,
+            "y": 0,
+            "w": 0,
+            "id": "minecraft:hopper",
+            "props": {
+              "enabled": "false",
+              "facing": "north"
+            }
+          },
+          {
+            "u": -4,
+            "y": 0,
+            "w": 0,
+            "id": "minecraft:comparator",
+            "props": {
+              "facing": "north",
+              "mode": "compare",
+              "powered": "true"
+            }
+          },
+          {
+            "u": -5,
+            "y": 0,
+            "w": 0,
+            "id": "minecraft:cobblestone"
+          },
+          {
+            "u": 0,
+            "y": 1,
+            "w": 10,
+            "id": "minecraft:stone"
+          },
+          {
+            "u": -5,
+            "y": 1,
+            "w": 10,
+            "id": "minecraft:stone"
+          },
+          {
+            "u": 0,
+            "y": 1,
+            "w": 9,
+            "id": "minecraft:stone"
+          },
+          {
+            "u": -1,
+            "y": 1,
+            "w": 9,
+            "id": "minecraft:stone"
+          },
+          {
+            "u": -4,
+            "y": 1,
+            "w": 9,
+            "id": "minecraft:stone"
+          },
+          {
+            "u": -5,
+            "y": 1,
+            "w": 9,
+            "id": "minecraft:stone"
+          },
+          {
+            "u": 0,
+            "y": 1,
+            "w": 8,
+            "id": "minecraft:stone"
+          },
+          {
+            "u": -1,
+            "y": 1,
+            "w": 8,
+            "id": "minecraft:redstone_wall_torch",
+            "props": {
+              "facing": "south",
+              "lit": "true"
+            }
+          },
+          {
+            "u": -2,
+            "y": 1,
+            "w": 8,
+            "id": "minecraft:hopper",
+            "props": {
+              "enabled": "false",
+              "facing": "east"
+            }
+          },
+          {
+            "u": -3,
+            "y": 1,
+            "w": 8,
+            "id": "minecraft:hopper",
+            "props": {
+              "enabled": "false",
+              "facing": "east"
+            }
+          },
+          {
+            "u": -4,
+            "y": 1,
+            "w": 8,
+            "id": "minecraft:redstone_wall_torch",
+            "props": {
+              "facing": "north",
+              "lit": "true"
+            }
+          },
+          {
+            "u": -5,
+            "y": 1,
+            "w": 8,
+            "id": "minecraft:stone"
+          },
+          {
+            "u": 0,
+            "y": 1,
+            "w": 7,
+            "id": "minecraft:redstone_wire",
+            "props": {
+              "east": "side",
+              "north": "none",
+              "power": "0",
+              "south": "side",
+              "west": "up"
+            }
+          },
+          {
+            "u": -1,
+            "y": 1,
+            "w": 7,
+            "id": "minecraft:repeater",
+            "props": {
+              "delay": "1",
+              "facing": "north",
+              "locked": "false",
+              "powered": "false"
+            }
+          },
+          {
+            "u": -2,
+            "y": 1,
+            "w": 7,
+            "id": "minecraft:hopper",
+            "props": {
+              "enabled": "true",
+              "facing": "east"
+            }
+          },
+          {
+            "u": -3,
+            "y": 1,
+            "w": 7,
+            "id": "minecraft:hopper",
+            "props": {
+              "enabled": "true",
+              "facing": "east"
+            }
+          },
+          {
+            "u": -4,
+            "y": 1,
+            "w": 7,
+            "id": "minecraft:repeater",
+            "props": {
+              "delay": "1",
+              "facing": "south",
+              "locked": "false",
+              "powered": "false"
+            }
+          },
+          {
+            "u": -5,
+            "y": 1,
+            "w": 7,
+            "id": "minecraft:redstone_wire",
+            "props": {
+              "east": "side",
+              "north": "side",
+              "power": "0",
+              "south": "none",
+              "west": "up"
+            }
+          },
+          {
+            "u": 0,
+            "y": 1,
+            "w": 6,
+            "id": "minecraft:redstone_wire",
+            "props": {
+              "east": "side",
+              "north": "none",
+              "power": "0",
+              "south": "none",
+              "west": "side"
+            }
+          },
+          {
+            "u": -2,
+            "y": 1,
+            "w": 6,
+            "id": "minecraft:brewing_stand",
+            "props": {
+              "has_bottle_0": "false",
+              "has_bottle_1": "false",
+              "has_bottle_2": "false"
+            }
+          },
+          {
+            "u": -3,
+            "y": 1,
+            "w": 6,
+            "id": "minecraft:brewing_stand",
+            "props": {
+              "has_bottle_0": "false",
+              "has_bottle_1": "false",
+              "has_bottle_2": "false"
+            }
+          },
+          {
+            "u": -5,
+            "y": 1,
+            "w": 6,
+            "id": "minecraft:redstone_wire",
+            "props": {
+              "east": "side",
+              "north": "none",
+              "power": "0",
+              "south": "none",
+              "west": "side"
+            }
+          },
+          {
+            "u": 0,
+            "y": 2,
+            "w": 12,
+            "id": "minecraft:stone"
+          },
+          {
+            "u": -5,
+            "y": 2,
+            "w": 12,
+            "id": "minecraft:stone"
+          },
+          {
+            "u": 0,
+            "y": 2,
+            "w": 11,
+            "id": "minecraft:stone"
+          },
+          {
+            "u": -1,
+            "y": 2,
+            "w": 11,
+            "id": "minecraft:stone"
+          },
+          {
+            "u": -4,
+            "y": 2,
+            "w": 11,
+            "id": "minecraft:stone"
+          },
+          {
+            "u": -5,
+            "y": 2,
+            "w": 11,
+            "id": "minecraft:stone"
+          },
+          {
+            "u": 0,
+            "y": 2,
+            "w": 10,
+            "id": "minecraft:stone"
+          },
+          {
+            "u": -1,
+            "y": 2,
+            "w": 10,
+            "id": "minecraft:redstone_wall_torch",
+            "props": {
+              "facing": "south",
+              "lit": "true"
+            }
+          },
+          {
+            "u": -2,
+            "y": 2,
+            "w": 10,
+            "id": "minecraft:hopper",
+            "props": {
+              "enabled": "false",
+              "facing": "east"
+            }
+          },
+          {
+            "u": -3,
+            "y": 2,
+            "w": 10,
+            "id": "minecraft:hopper",
+            "props": {
+              "enabled": "false",
+              "facing": "east"
+            }
+          },
+          {
+            "u": -4,
+            "y": 2,
+            "w": 10,
+            "id": "minecraft:redstone_wall_torch",
+            "props": {
+              "facing": "north",
+              "lit": "true"
+            }
+          },
+          {
+            "u": -5,
+            "y": 2,
+            "w": 10,
+            "id": "minecraft:stone"
+          },
+          {
+            "u": 0,
+            "y": 2,
+            "w": 9,
+            "id": "minecraft:redstone_wire",
+            "props": {
+              "east": "side",
+              "north": "none",
+              "power": "0",
+              "south": "side",
+              "west": "up"
+            }
+          },
+          {
+            "u": -1,
+            "y": 2,
+            "w": 9,
+            "id": "minecraft:repeater",
+            "props": {
+              "delay": "1",
+              "facing": "north",
+              "locked": "false",
+              "powered": "false"
+            }
+          },
+          {
+            "u": -2,
+            "y": 2,
+            "w": 9,
+            "id": "minecraft:hopper",
+            "props": {
+              "enabled": "true",
+              "facing": "east"
+            }
+          },
+          {
+            "u": -3,
+            "y": 2,
+            "w": 9,
+            "id": "minecraft:hopper",
+            "props": {
+              "enabled": "true",
+              "facing": "east"
+            }
+          },
+          {
+            "u": -4,
+            "y": 2,
+            "w": 9,
+            "id": "minecraft:repeater",
+            "props": {
+              "delay": "1",
+              "facing": "south",
+              "locked": "false",
+              "powered": "false"
+            }
+          },
+          {
+            "u": -5,
+            "y": 2,
+            "w": 9,
+            "id": "minecraft:redstone_wire",
+            "props": {
+              "east": "side",
+              "north": "side",
+              "power": "0",
+              "south": "none",
+              "west": "up"
+            }
+          },
+          {
+            "u": 0,
+            "y": 2,
+            "w": 8,
+            "id": "minecraft:redstone_wire",
+            "props": {
+              "east": "side",
+              "north": "none",
+              "power": "0",
+              "south": "none",
+              "west": "side"
+            }
+          },
+          {
+            "u": -2,
+            "y": 2,
+            "w": 8,
+            "id": "minecraft:brewing_stand",
+            "props": {
+              "has_bottle_0": "false",
+              "has_bottle_1": "false",
+              "has_bottle_2": "false"
+            }
+          },
+          {
+            "u": -3,
+            "y": 2,
+            "w": 8,
+            "id": "minecraft:brewing_stand",
+            "props": {
+              "has_bottle_0": "false",
+              "has_bottle_1": "false",
+              "has_bottle_2": "false"
+            }
+          },
+          {
+            "u": -5,
+            "y": 2,
+            "w": 8,
+            "id": "minecraft:redstone_wire",
+            "props": {
+              "east": "side",
+              "north": "none",
+              "power": "0",
+              "south": "none",
+              "west": "side"
+            }
+          },
+          {
+            "u": 0,
+            "y": 3,
+            "w": 14,
+            "id": "minecraft:stone"
+          },
+          {
+            "u": -1,
+            "y": 3,
+            "w": 14,
+            "id": "minecraft:stone"
+          },
+          {
+            "u": -2,
+            "y": 3,
+            "w": 14,
+            "id": "minecraft:stone"
+          },
+          {
+            "u": -3,
+            "y": 3,
+            "w": 14,
+            "id": "minecraft:stone"
+          },
+          {
+            "u": -4,
+            "y": 3,
+            "w": 14,
+            "id": "minecraft:stone"
+          },
+          {
+            "u": -5,
+            "y": 3,
+            "w": 14,
+            "id": "minecraft:stone"
+          },
+          {
+            "u": 0,
+            "y": 3,
+            "w": 13,
+            "id": "minecraft:stone"
+          },
+          {
+            "u": -1,
+            "y": 3,
+            "w": 13,
+            "id": "minecraft:stone"
+          },
+          {
+            "u": -4,
+            "y": 3,
+            "w": 13,
+            "id": "minecraft:stone"
+          },
+          {
+            "u": -5,
+            "y": 3,
+            "w": 13,
+            "id": "minecraft:stone"
+          },
+          {
+            "u": 0,
+            "y": 3,
+            "w": 12,
+            "id": "minecraft:stone"
+          },
+          {
+            "u": -1,
+            "y": 3,
+            "w": 12,
+            "id": "minecraft:redstone_wall_torch",
+            "props": {
+              "facing": "south",
+              "lit": "true"
+            }
+          },
+          {
+            "u": -2,
+            "y": 3,
+            "w": 12,
+            "id": "minecraft:hopper",
+            "props": {
+              "enabled": "false",
+              "facing": "east"
+            }
+          },
+          {
+            "u": -3,
+            "y": 3,
+            "w": 12,
+            "id": "minecraft:hopper",
+            "props": {
+              "enabled": "false",
+              "facing": "east"
+            }
+          },
+          {
+            "u": -4,
+            "y": 3,
+            "w": 12,
+            "id": "minecraft:redstone_wall_torch",
+            "props": {
+              "facing": "north",
+              "lit": "true"
+            }
+          },
+          {
+            "u": -5,
+            "y": 3,
+            "w": 12,
+            "id": "minecraft:stone"
+          },
+          {
+            "u": 0,
+            "y": 3,
+            "w": 11,
+            "id": "minecraft:redstone_wire",
+            "props": {
+              "east": "side",
+              "north": "none",
+              "power": "0",
+              "south": "side",
+              "west": "up"
+            }
+          },
+          {
+            "u": -1,
+            "y": 3,
+            "w": 11,
+            "id": "minecraft:repeater",
+            "props": {
+              "delay": "1",
+              "facing": "north",
+              "locked": "false",
+              "powered": "false"
+            }
+          },
+          {
+            "u": -2,
+            "y": 3,
+            "w": 11,
+            "id": "minecraft:hopper",
+            "props": {
+              "enabled": "true",
+              "facing": "east"
+            }
+          },
+          {
+            "u": -3,
+            "y": 3,
+            "w": 11,
+            "id": "minecraft:hopper",
+            "props": {
+              "enabled": "true",
+              "facing": "east"
+            }
+          },
+          {
+            "u": -4,
+            "y": 3,
+            "w": 11,
+            "id": "minecraft:repeater",
+            "props": {
+              "delay": "1",
+              "facing": "south",
+              "locked": "false",
+              "powered": "false"
+            }
+          },
+          {
+            "u": -5,
+            "y": 3,
+            "w": 11,
+            "id": "minecraft:redstone_wire",
+            "props": {
+              "east": "side",
+              "north": "side",
+              "power": "0",
+              "south": "none",
+              "west": "up"
+            }
+          },
+          {
+            "u": 0,
+            "y": 3,
+            "w": 10,
+            "id": "minecraft:redstone_wire",
+            "props": {
+              "east": "side",
+              "north": "none",
+              "power": "0",
+              "south": "none",
+              "west": "side"
+            }
+          },
+          {
+            "u": -2,
+            "y": 3,
+            "w": 10,
+            "id": "minecraft:brewing_stand",
+            "props": {
+              "has_bottle_0": "false",
+              "has_bottle_1": "false",
+              "has_bottle_2": "false"
+            }
+          },
+          {
+            "u": -3,
+            "y": 3,
+            "w": 10,
+            "id": "minecraft:brewing_stand",
+            "props": {
+              "has_bottle_0": "false",
+              "has_bottle_1": "false",
+              "has_bottle_2": "false"
+            }
+          },
+          {
+            "u": -5,
+            "y": 3,
+            "w": 10,
+            "id": "minecraft:redstone_wire",
+            "props": {
+              "east": "side",
+              "north": "none",
+              "power": "0",
+              "south": "none",
+              "west": "side"
+            }
+          },
+          {
+            "u": 0,
+            "y": 4,
+            "w": 14,
+            "id": "minecraft:redstone_wire",
+            "props": {
+              "east": "side",
+              "north": "none",
+              "power": "0",
+              "south": "side",
+              "west": "none"
+            }
+          },
+          {
+            "u": -1,
+            "y": 4,
+            "w": 14,
+            "id": "minecraft:redstone_wire",
+            "props": {
+              "east": "none",
+              "north": "side",
+              "power": "0",
+              "south": "side",
+              "west": "none"
+            }
+          },
+          {
+            "u": -2,
+            "y": 4,
+            "w": 14,
+            "id": "minecraft:redstone_wire",
+            "props": {
+              "east": "none",
+              "north": "side",
+              "power": "0",
+              "south": "side",
+              "west": "none"
+            }
+          },
+          {
+            "u": -3,
+            "y": 4,
+            "w": 14,
+            "id": "minecraft:redstone_wire",
+            "props": {
+              "east": "none",
+              "north": "side",
+              "power": "0",
+              "south": "side",
+              "west": "none"
+            }
+          },
+          {
+            "u": -4,
+            "y": 4,
+            "w": 14,
+            "id": "minecraft:redstone_wire",
+            "props": {
+              "east": "none",
+              "north": "side",
+              "power": "0",
+              "south": "side",
+              "west": "none"
+            }
+          },
+          {
+            "u": -5,
+            "y": 4,
+            "w": 14,
+            "id": "minecraft:redstone_wire",
+            "props": {
+              "east": "side",
+              "north": "side",
+              "power": "0",
+              "south": "none",
+              "west": "none"
+            }
+          },
+          {
+            "u": 0,
+            "y": 4,
+            "w": 13,
+            "id": "minecraft:redstone_wire",
+            "props": {
+              "east": "side",
+              "north": "none",
+              "power": "0",
+              "south": "side",
+              "west": "side"
+            }
+          },
+          {
+            "u": -1,
+            "y": 4,
+            "w": 13,
+            "id": "minecraft:repeater",
+            "props": {
+              "delay": "1",
+              "facing": "north",
+              "locked": "false",
+              "powered": "false"
+            }
+          },
+          {
+            "u": -2,
+            "y": 4,
+            "w": 13,
+            "id": "minecraft:hopper",
+            "props": {
+              "enabled": "true",
+              "facing": "east"
+            }
+          },
+          {
+            "u": -3,
+            "y": 4,
+            "w": 13,
+            "id": "minecraft:hopper",
+            "props": {
+              "enabled": "true",
+              "facing": "east"
+            }
+          },
+          {
+            "u": -4,
+            "y": 4,
+            "w": 13,
+            "id": "minecraft:repeater",
+            "props": {
+              "delay": "1",
+              "facing": "south",
+              "locked": "false",
+              "powered": "false"
+            }
+          },
+          {
+            "u": -5,
+            "y": 4,
+            "w": 13,
+            "id": "minecraft:redstone_wire",
+            "props": {
+              "east": "side",
+              "north": "side",
+              "power": "0",
+              "south": "none",
+              "west": "side"
+            }
+          },
+          {
+            "u": 0,
+            "y": 4,
+            "w": 12,
+            "id": "minecraft:redstone_wire",
+            "props": {
+              "east": "side",
+              "north": "none",
+              "power": "0",
+              "south": "none",
+              "west": "side"
+            }
+          },
+          {
+            "u": -2,
+            "y": 4,
+            "w": 12,
+            "id": "minecraft:brewing_stand",
+            "props": {
+              "has_bottle_0": "false",
+              "has_bottle_1": "false",
+              "has_bottle_2": "false"
+            }
+          },
+          {
+            "u": -3,
+            "y": 4,
+            "w": 12,
+            "id": "minecraft:brewing_stand",
+            "props": {
+              "has_bottle_0": "false",
+              "has_bottle_1": "false",
+              "has_bottle_2": "false"
+            }
+          },
+          {
+            "u": -5,
+            "y": 4,
+            "w": 12,
+            "id": "minecraft:redstone_wire",
+            "props": {
+              "east": "side",
+              "north": "none",
+              "power": "0",
+              "south": "none",
+              "west": "side"
+            }
+          },
+          {
+            "u": -2,
+            "y": 5,
+            "w": 13,
+            "id": "minecraft:chest",
+            "props": {
+              "facing": "east",
+              "type": "LEFT",
+              "waterlogged": "false"
+            }
+          },
+          {
+            "u": -3,
+            "y": 5,
+            "w": 13,
+            "id": "minecraft:chest",
+            "props": {
+              "facing": "east",
+              "type": "RIGHT",
+              "waterlogged": "false"
+            }
+          }
+        ],
+        "containers": [
+          {
+            "u": -2,
+            "y": 0,
+            "w": 6,
+            "id": "minecraft:hopper",
+            "items": [],
+            "role": ""
+          },
+          {
+            "u": -3,
+            "y": 0,
+            "w": 6,
+            "id": "minecraft:hopper",
+            "items": [],
+            "role": ""
+          },
+          {
+            "u": -2,
+            "y": 0,
+            "w": 5,
+            "id": "minecraft:chest",
+            "items": [],
+            "role": ""
+          },
+          {
+            "u": -3,
+            "y": 0,
+            "w": 5,
+            "id": "minecraft:chest",
+            "items": [],
+            "role": ""
+          },
+          {
+            "u": -2,
+            "y": 0,
+            "w": 0,
+            "id": "minecraft:hopper",
+            "items": [],
+            "role": ""
+          },
+          {
+            "u": -3,
+            "y": 0,
+            "w": 0,
+            "id": "minecraft:hopper",
+            "items": [],
+            "role": ""
+          },
+          {
+            "u": -2,
+            "y": 1,
+            "w": 8,
+            "id": "minecraft:hopper",
+            "items": [],
+            "role": ""
+          },
+          {
+            "u": -3,
+            "y": 1,
+            "w": 8,
+            "id": "minecraft:hopper",
+            "items": [],
+            "role": ""
+          },
+          {
+            "u": -2,
+            "y": 1,
+            "w": 7,
+            "id": "minecraft:hopper",
+            "items": [],
+            "role": ""
+          },
+          {
+            "u": -3,
+            "y": 1,
+            "w": 7,
+            "id": "minecraft:hopper",
+            "items": [],
+            "role": ""
+          },
+          {
+            "u": -2,
+            "y": 1,
+            "w": 6,
+            "id": "minecraft:brewing_stand",
+            "items": [],
+            "role": ""
+          },
+          {
+            "u": -3,
+            "y": 1,
+            "w": 6,
+            "id": "minecraft:brewing_stand",
+            "items": [],
+            "role": ""
+          },
+          {
+            "u": -2,
+            "y": 2,
+            "w": 10,
+            "id": "minecraft:hopper",
+            "items": [],
+            "role": ""
+          },
+          {
+            "u": -3,
+            "y": 2,
+            "w": 10,
+            "id": "minecraft:hopper",
+            "items": [],
+            "role": ""
+          },
+          {
+            "u": -2,
+            "y": 2,
+            "w": 9,
+            "id": "minecraft:hopper",
+            "items": [],
+            "role": ""
+          },
+          {
+            "u": -3,
+            "y": 2,
+            "w": 9,
+            "id": "minecraft:hopper",
+            "items": [],
+            "role": ""
+          },
+          {
+            "u": -2,
+            "y": 2,
+            "w": 8,
+            "id": "minecraft:brewing_stand",
+            "items": [],
+            "role": ""
+          },
+          {
+            "u": -3,
+            "y": 2,
+            "w": 8,
+            "id": "minecraft:brewing_stand",
+            "items": [],
+            "role": ""
+          },
+          {
+            "u": -2,
+            "y": 3,
+            "w": 12,
+            "id": "minecraft:hopper",
+            "items": [],
+            "role": ""
+          },
+          {
+            "u": -3,
+            "y": 3,
+            "w": 12,
+            "id": "minecraft:hopper",
+            "items": [],
+            "role": ""
+          },
+          {
+            "u": -2,
+            "y": 3,
+            "w": 11,
+            "id": "minecraft:hopper",
+            "items": [],
+            "role": ""
+          },
+          {
+            "u": -3,
+            "y": 3,
+            "w": 11,
+            "id": "minecraft:hopper",
+            "items": [],
+            "role": ""
+          },
+          {
+            "u": -2,
+            "y": 3,
+            "w": 10,
+            "id": "minecraft:brewing_stand",
+            "items": [],
+            "role": ""
+          },
+          {
+            "u": -3,
+            "y": 3,
+            "w": 10,
+            "id": "minecraft:brewing_stand",
+            "items": [],
+            "role": ""
+          },
+          {
+            "u": -2,
+            "y": 4,
+            "w": 13,
+            "id": "minecraft:hopper",
+            "items": [],
+            "role": ""
+          },
+          {
+            "u": -3,
+            "y": 4,
+            "w": 13,
+            "id": "minecraft:hopper",
+            "items": [],
+            "role": ""
+          },
+          {
+            "u": -2,
+            "y": 4,
+            "w": 12,
+            "id": "minecraft:brewing_stand",
+            "items": [],
+            "role": ""
+          },
+          {
+            "u": -3,
+            "y": 4,
+            "w": 12,
+            "id": "minecraft:brewing_stand",
+            "items": [],
+            "role": ""
+          },
+          {
+            "u": -2,
+            "y": 5,
+            "w": 13,
+            "id": "minecraft:chest",
+            "items": [],
+            "role": ""
+          },
+          {
+            "u": -3,
+            "y": 5,
+            "w": 13,
+            "id": "minecraft:chest",
+            "items": [],
+            "role": ""
+          }
+        ],
+        "meta": {
+          "brewingStages": 1,
+          "brewTimeTicks": 400,
+          "brewTimeSeconds": 20.0,
+          "redstoneTicks": 200,
+          "repeatersAt4Ticks": 50
+        }
+      }
+    }
+  }
+}
